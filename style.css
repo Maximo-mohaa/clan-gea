@@ -1,0 +1,397 @@
+@import url('https://googleapis.com');
+
+:root {
+    --bg-dark: #0b0c0e;
+    --bg-card: #14161a;
+    --gold: #d4af37;
+    --gold-light: #f3e5ab;
+    --celeste: #5bc0eb;
+    --text-main: #e4e6eb;
+    --text-muted: #9ca3af;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+}
+
+/* Barra de Navegación */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(11, 12, 14, 0.95);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--gold);
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.nav-brand span {
+    color: var(--celeste);
+}
+
+.nav-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* Portada Principal (Hero) */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px 60px;
+    background: radial-gradient(circle at center, #1c1f26 0%, #0b0c0e 75%);
+}
+
+.hero-logo {
+    width: 240px;
+    max-width: 70%;
+    margin-bottom: 25px;
+    filter: drop-shadow(0 0 25px rgba(212, 175, 55, 0.35));
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+.badge-20 {
+    background: rgba(212, 175, 55, 0.15);
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    color: #fff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.hero h1 span {
+    color: var(--celeste);
+}
+
+.hero p {
+    max-width: 650px;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Botones */
+.btn-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+    cursor: pointer;
+    border: none;
+    font-size: 0.95rem;
+}
+
+.btn-gold {
+    background: linear-gradient(135deg, #d4af37, #aa821c);
+    color: #000;
+}
+
+.btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--celeste);
+    color: var(--celeste);
+}
+
+.btn-outline:hover {
+    background: rgba(91, 192, 235, 0.1);
+}
+
+/* Secciones Generales */
+section {
+    padding: 80px 8%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 2.2rem;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 50px;
+}
+
+/* Vitrina de las 5 Estrellas */
+.stars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.star-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.star-card.champion {
+    border: 1px solid var(--gold);
+    background: linear-gradient(180deg, rgba(212, 175, 55, 0.15) 0%, var(--bg-card) 100%);
+}
+
+.star-card:hover {
+    transform: translateY(-5px);
+}
+
+.star-icon {
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.champion .star-icon {
+    font-size: 2.6rem;
+    filter: drop-shadow(0 0 10px var(--gold));
+}
+
+.star-year {
+    font-family: 'Cinzel', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.star-desc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+/* Historia - Línea de tiempo */
+.timeline {
+    border-left: 2px solid var(--gold);
+    padding-left: 30px;
+    margin-left: 15px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -37px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--celeste);
+    border: 2px solid var(--gold);
+}
+
+.timeline-date {
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.timeline-item h3 {
+    color: #fff;
+    margin: 5px 0 8px;
+}
+
+.timeline-item p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Servidor y Ranking */
+.server-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.card-box {
+    background: var(--bg-card);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.ip-box {
+    background: #08090a;
+    border: 1px dashed var(--gold);
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    font-family: monospace;
+    font-size: 1rem;
+    color: var(--celeste);
+}
+
+.ranking-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+.ranking-table th {
+    text-align: left;
+    color: var(--gold);
+    padding-bottom: 10px;
+    border-bottom: 1px solid #2a2e37;
+}
+
+.ranking-table td {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Formulario de Reclutamiento */
+.recruit-form {
+    max-width: 600px;
+    margin: auto;
+    background: var(--bg-card);
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid rgba(91, 192, 235, 0.3);
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: var(--gold-light);
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #2c313c;
+    background: #0b0c0e;
+    color: #fff;
+    font-family: inherit;
+}
+
+/* Pie de página y Redes Sociales */
+footer {
+    background: #070809;
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    padding: 50px 8% 30px;
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--bg-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+    font-size: 1.3rem;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: #000;
+    transform: scale(1.1);
+}
+
+/* Adaptación a Celulares */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    section {
+        padding: 60px 5%;
+    }
+}
