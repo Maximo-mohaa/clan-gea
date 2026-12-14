@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unirse al Clan | Clan GEA</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <img src="escudo-gea.png" alt="GEA">
+            CLAN <span>G.E.A</span>
+        </a>
+        <div class="nav-links">
+            <a href="estrellas.html">Estrellas</a>
+            <a href="historia.html">Historia</a>
+            <a href="servidor.html">Servidor</a>
+            <a href="unirse.html" class="active">Unirse</a>
+            <a href="perfil.html" class="nav-btn-profile"><i class="fas fa-user-shield"></i> Mi Perfil / ELO</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <span class="section-kicker">Reclutamiento Oficial • 2026</span>
+        <h1 class="section-title" style="font-size: 2.4rem;">Sumate al Grupo Élite Argentino</h1>
+        <p style="color: var(--text-muted); max-width: 650px; margin: 10px auto 0;">
+            Buscamos soldados con ganas de jugar en equipo, respetar la camiseta y mantener viva la leyenda de Medal of Honor.
+        </p>
+    </header>
+
+    <section class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 30px; align-items: start;">
+            
+            <div class="card-box" style="border-color: var(--border-gold);">
+                <h2 style="color: var(--gold); margin-bottom: 18px;"><i class="fas fa-crosshairs"></i> Formulario de Alistamiento</h2>
+                <form onsubmit="enviarWhatsApp(event)">
+                    <div class="form-group">
+                        <label>Tu Nick en el juego</label>
+                        <input type="text" id="nick" placeholder="Ej: Cazador_AR" required>
+                    </div>
+                    <div class="form-group">
+                        <label>País</label>
+                        <input type="text" id="pais" placeholder="Ej: Argentina" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Experiencia en MOHAA / Breakthrough</label>
+                        <select id="exp">
+                            <option value="Veterano (vuelvo después de años)">Veterano (vuelvo después de años)</option>
+                            <option value="Jugador activo">Jugador activo</option>
+                            <option value="Nuevo en el juego (necesito ayuda para instalar)">Nuevo en el juego (necesito ayuda para instalar)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center;">
+                        <i class="fab fa-whatsapp"></i> Enviar Postulación por WhatsApp
+                    </button>
+                </form>
+            </div>
+
+            <div class="card-box">
+                <h2 style="color: #fff; margin-bottom: 15px;">Canales Oficiales del Clan</h2>
+                <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 20px;">
+                    Además de escribirnos por WhatsApp, podés sumarte a nuestro servidor de voz en Discord o seguir las novedades y transmisiones en nuestras redes:
+                </p>
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                    <a href="https://discord.com" target="_blank" id="btn-discord-unirse" class="btn btn-dark" style="justify-content: center;">
+                        <i class="fab fa-discord" style="color: #5865F2;"></i> Entrar al Discord de GEA
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="btn btn-dark" style="justify-content: center;">
+                        <i class="fab fa-instagram" style="color: #E1306C;"></i> Instagram Oficial
+                    </a>
+                    <a href="https://facebook.com" target="_blank" class="btn btn-dark" style="justify-content: center;">
+                        <i class="fab fa-facebook-f" style="color: #1877F2;"></i> Facebook Clan GEA
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="nav-brand" style="justify-content: center;">CLAN <span>G.E.A</span> • DESDE 2006</div>
+        <p style="color: #555; font-size: 0.78rem; margin-top: 15px;">© 2006 - 2026 Grupo Élite Argentino. Liderado por MAXIMO.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
