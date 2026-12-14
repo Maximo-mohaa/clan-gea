@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servidor Oficial | Clan GEA</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <img src="escudo-gea.png" alt="GEA">
+            CLAN <span>G.E.A</span>
+        </a>
+        <div class="nav-links">
+            <a href="estrellas.html">Estrellas</a>
+            <a href="historia.html">Historia</a>
+            <a href="servidor.html" class="active">Servidor</a>
+            <a href="unirse.html">Unirse</a>
+            <a href="perfil.html" class="nav-btn-profile"><i class="fas fa-user-shield"></i> Mi Perfil / ELO</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <span class="section-kicker">Infraestructura Dedicada • Breakthrough</span>
+        <h1 class="section-title" style="font-size: 2.4rem;">Servidor Privado GEA</h1>
+        <p style="color: var(--text-muted); max-width: 650px; margin: 10px auto 0;">
+            Partidas competitivas, ping estable para Latinoamérica y control estricto de identidad.
+        </p>
+    </header>
+
+    <section class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px;">
+            
+            <div class="card-box" style="border-color: var(--gold);">
+                <span class="badge-mode">Acceso Protegido</span>
+                <h2 style="color: #fff; margin: 12px 0;">Solicitar IP de Conexión</h2>
+                <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 20px;">
+                    Por razones de seguridad, nuestro servidor de <em>Medal of Honor: Breakthrough</em> se mantiene oculto de las listas públicas. Escribinos directo por WhatsApp para recibir la dirección IP y sumarte a las partidas nocturnas.
+                </p>
+                <button onclick="pedirAccesoServer()" class="btn btn-gold" style="width: 100%; justify-content: center;">
+                    <i class="fab fa-whatsapp"></i> Pedir IP por WhatsApp
+                </button>
+            </div>
+
+            <div class="card-box">
+                <span class="badge-mode" style="background: var(--celeste);">Reglas del Servidor</span>
+                <h2 style="color: #fff; margin: 12px 0;">Requisitos para Sumar ELO</h2>
+                <ul style="color: var(--text-muted); font-size: 0.92rem; padding-left: 18px; line-height: 1.9;">
+                    <li><strong>Nick obligatorio:</strong> Los jugadores que entren sin nombre o como anónimos son filtrados automáticamente.</li>
+                    <li><strong>Cuenta oficial:</strong> Para que tus partidas sumen puntos en la escalera ELO debés crear tu perfil en la web con tu Nick exacto.</li>
+                    <li><strong>Juego limpio:</strong> Tolerancia cero al uso de cheats, scripts ilegales o modificaciones prohibidas.</li>
+                    <li><strong>Conexión:</strong> Abrí la consola del juego (tecla <strong>º</strong> o <strong>~</strong>) y escribí <code>connect IP:PUERTO</code>.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="nav-brand" style="justify-content: center;">CLAN <span>G.E.A</span> • DESDE 2006</div>
+        <p style="color: #555; font-size: 0.78rem; margin-top: 15px;">© 2006 - 2026 Grupo Élite Argentino. Liderado por MAXIMO.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
