@@ -441,36 +441,41 @@ nav {
     color: var(--gold-bright);
 }
 
-/* PÁGINAS SECUNDARIAS Y PIE DE PÁGINA */
-.page-header {
-    padding: 140px 6% 60px;
-    background-color: #14171d;
+/* FONDOS A PANTALLA COMPLETA POR PÁGINA */
+body.bg-estrellas,
+body.bg-historia,
+body.bg-servidor,
+body.bg-unirse,
+body.bg-perfil {
     background-size: cover;
-    background-position: center;
+    background-position: center top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+body.bg-estrellas {
+    background-image: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.92) 100%), url('fondo-estrellas.jpg');
+}
+body.bg-historia {
+    background-image: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.92) 100%), url('fondo-historia.jpg');
+}
+body.bg-servidor {
+    background-image: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.92) 100%), url('fondo-servidor.jpg');
+}
+body.bg-unirse {
+    background-image: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.92) 100%), url('fondo-unirse.jpg');
+}
+body.bg-perfil {
+    background-image: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.92) 100%), url('fondo-perfil.jpg');
+}
+
+.page-header {
+    padding: 140px 6% 40px;
+    background: transparent;
     border-bottom: 1px solid var(--border-subtle);
     text-align: center;
-    position: relative;
 }
 
-.page-header::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.94) 100%);
-    z-index: 1;
-}
-
-.page-header > * {
-    position: relative;
-    z-index: 2;
-}
-
-/* Fondos individuales por sección */
-.bg-estrellas { background-image: url('fondo-estrellas.jpg'); }
-.bg-historia  { background-image: url('fondo-historia.jpg'); }
-.bg-servidor  { background-image: url('fondo-servidor.jpg'); }
-.bg-unirse    { background-image: url('fondo-unirse.jpg'); }
-.bg-perfil    { background-image: url('fondo-perfil.jpg'); }
 }
 
 .card-box {
