@@ -10,177 +10,243 @@
 <body>
 
     <nav>
-        <a href="#" class="nav-brand">CLAN <span>G.E.A</span></a>
+        <a href="index.html" class="nav-brand">
+            <img src="escudo-gea.png" alt="GEA">
+            CLAN <span>G.E.A</span>
+        </a>
         <div class="nav-links">
-            <a href="#palmares">Estrellas</a>
-            <a href="#historia">Historia</a>
-            <a href="#servidor">Servidor & Ranking</a>
-            <a href="#reclutamiento">Unirse</a>
+            <a href="estrellas.html">Estrellas</a>
+            <a href="historia.html">Historia</a>
+            <a href="servidor.html">Servidor</a>
+            <a href="unirse.html">Unirse</a>
+            <a href="perfil.html" class="nav-btn-profile"><i class="fas fa-user-shield"></i> Mi Perfil / ELO</a>
         </div>
     </nav>
 
     <header class="hero">
         <img src="escudo-gea.png" alt="Escudo Oficial Clan GEA" class="hero-logo">
-        <div class="badge-20">20 AÑOS DE HISTORIA • 2006 - 2026</div>
+        <div class="badge-20">★ 20 AÑOS DE HISTORIA • DESDE 2006 ★</div>
         <h1>Grupo Élite <span>Argentino</span></h1>
-        <p>El primer clan oficial de Medal of Honor: Spearhead y Breakthrough en Argentina. Dos décadas de camaradería, competencia y pasión intacta bajo el liderazgo de MAXIMO.</p>
+        <p>El primer clan oficial de Medal of Honor: Spearhead y Breakthrough en Argentina. Dos décadas de historia, competencia y camaradería bajo el liderazgo de MAXIMO.</p>
         <div class="btn-group">
-            <a href="#reclutamiento" class="btn btn-gold"><i class="fas fa-crosshairs"></i> Quiero ser GEA</a>
-            <a href="#servidor" class="btn btn-outline"><i class="fas fa-shield-alt"></i> Pedir Acceso al Server</a>
+            <a href="jugadores.html" class="btn btn-gold"><i class="fas fa-trophy"></i> Ver Clasificaciones</a>
+            <a href="https://discord.com" id="btn-discord-hero" target="_blank" class="btn btn-dark"><i class="fab fa-discord"></i> Únete a Discord</a>
         </div>
     </header>
 
-    <section id="palmares">
-        <h2 class="section-title">Nuestras 5 Estrellas</h2>
-        <p class="section-subtitle">Cada estrella sobre nuestra águila representa la gloria conquistada en el campo de batalla.</p>
-        <div class="stars-grid">
-            <div class="star-card">
-                <div class="star-icon"><i class="fas fa-star"></i></div>
-                <div class="star-year">2022</div>
-                <div class="star-desc">Campeón Torneo Interclanes</div>
+    <section class="container">
+        <div class="section-header">
+            <div>
+                <span class="section-kicker">Escalera Oficial • Temporada Activa</span>
+                <h2 class="section-title">Mejores Jugadores</h2>
             </div>
-            <div class="star-card">
-                <div class="star-icon"><i class="fas fa-star"></i></div>
-                <div class="star-year">2022</div>
-                <div class="star-desc">Campeón Torneo Interclanes</div>
-            </div>
-            <div class="star-card champion">
-                <div class="star-icon"><i class="fas fa-star"></i></div>
-                <div class="star-year">2021 • CAMPEÓN NACIONAL</div>
-                <div class="star-desc">Título Oficial de Campeón Argentino</div>
-            </div>
-            <div class="star-card">
-                <div class="star-icon"><i class="fas fa-star"></i></div>
-                <div class="star-year">2023</div>
-                <div class="star-desc">Campeón Torneo Interclanes</div>
-            </div>
-            <div class="star-card">
-                <div class="star-icon"><i class="fas fa-star"></i></div>
-                <div class="star-year">2024</div>
-                <div class="star-desc">Campeón Torneo Interclanes</div>
-            </div>
+            <a href="jugadores.html" class="link-all">Todos los jugadores <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="players-grid" id="top10-container">
+            <a href="perfil.html?user=MAXIMO" class="player-card top-1">
+                <span class="player-rank">#1</span>
+                <div class="player-avatar"><img src="escudo-gea.png" alt="Avatar"></div>
+                <div class="player-name">[GEA] MAXIMO 🇦🇷</div>
+                <div class="player-elo">1240</div>
+                <div class="player-stats">ELO Oficial • 68% Victorias</div>
+            </a>
+            <a href="perfil.html?user=FOX" class="player-card top-2">
+                <span class="player-rank">#2</span>
+                <div class="player-avatar"><img src="escudo-gea.png" alt="Avatar"></div>
+                <div class="player-name">[GEA] FOX 🇦🇷</div>
+                <div class="player-elo">1195</div>
+                <div class="player-stats">ELO Oficial • 64% Victorias</div>
+            </a>
+            <a href="perfil.html?user=ANDRES" class="player-card top-3">
+                <span class="player-rank">#3</span>
+                <div class="player-avatar"><img src="escudo-gea.png" alt="Avatar"></div>
+                <div class="player-name">[GEA] ANDRES 🇦🇷</div>
+                <div class="player-elo">1160</div>
+                <div class="player-stats">ELO Oficial • 61% Victorias</div>
+            </a>
+            <a href="perfil.html?user=RUDY" class="player-card">
+                <span class="player-rank">#4</span>
+                <div class="player-avatar"><img src="escudo-gea.png" alt="Avatar"></div>
+                <div class="player-name">[GEA] RUDY 🇦🇷</div>
+                <div class="player-elo">1135</div>
+                <div class="player-stats">ELO Oficial • 59% Victorias</div>
+            </a>
+            <a href="perfil.html?user=SAMBUCETTI" class="player-card">
+                <span class="player-rank">#5</span>
+                <div class="player-avatar"><img src="escudo-gea.png" alt="Avatar"></div>
+                <div class="player-name">[GEA] SAMBUCETTI 🇦🇷</div>
+                <div class="player-elo">1110</div>
+                <div class="player-stats">ELO Oficial • 57% Victorias</div>
+            </a>
+            <a href="perfil.html" class="player-card">
+                <span class="player-rank">#6</span>
+                <div class="player-avatar"><i class="fas fa-user" style="color:var(--gold)"></i></div>
+                <div class="player-name">Jugador_06 🇦🇷</div>
+                <div class="player-elo">1085</div>
+                <div class="player-stats">ELO Oficial • 55% Victorias</div>
+            </a>
+            <a href="perfil.html" class="player-card">
+                <span class="player-rank">#7</span>
+                <div class="player-avatar"><i class="fas fa-user" style="color:var(--gold)"></i></div>
+                <div class="player-name">Jugador_07 🇨🇱</div>
+                <div class="player-elo">1060</div>
+                <div class="player-stats">ELO Oficial • 53% Victorias</div>
+            </a>
+            <a href="perfil.html" class="player-card">
+                <span class="player-rank">#8</span>
+                <div class="player-avatar"><i class="fas fa-user" style="color:var(--gold)"></i></div>
+                <div class="player-name">Jugador_08 🇺🇾</div>
+                <div class="player-elo">1042</div>
+                <div class="player-stats">ELO Oficial • 51% Victorias</div>
+            </a>
+            <a href="perfil.html" class="player-card">
+                <span class="player-rank">#9</span>
+                <div class="player-avatar"><i class="fas fa-user" style="color:var(--gold)"></i></div>
+                <div class="player-name">Jugador_09 🇦🇷</div>
+                <div class="player-elo">1025</div>
+                <div class="player-stats">ELO Oficial • 50% Victorias</div>
+            </a>
+            <a href="perfil.html" class="player-card">
+                <span class="player-rank">#10</span>
+                <div class="player-avatar"><i class="fas fa-user" style="color:var(--gold)"></i></div>
+                <div class="player-name">Jugador_10 🇦🇷</div>
+                <div class="player-elo">1010</div>
+                <div class="player-stats">ELO Oficial • 49% Victorias</div>
+            </a>
         </div>
     </section>
-
-    <section id="historia">
-        <h2 class="section-title">20 Años de Legado</h2>
-        <p class="section-subtitle">La historia del clan que sobrevivió a la era de los cibercafés y sigue haciendo historia.</p>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-date">20 DE MARZO DE 2006</div>
-                <h3>El Nacimiento de una Leyenda</h3>
-                <p>Fundado por USSMarrior junto a FOX, ANDRES, MAXIMO, RUDY y SAMBUCETTI. GEA nace como el primer clan argentino dedicado oficialmente a las expansiones Spearhead y Breakthrough de Medal of Honor: Allied Assault.</p>
+    <section class="container" style="padding-top: 10px;">
+        <div class="section-header">
+            <div>
+                <span class="section-kicker">Registro de Combate • Últimos 4 Días</span>
+                <h2 class="section-title">Últimas Actividades</h2>
             </div>
-            <div class="timeline-item">
-                <div class="timeline-date">2006 • EL PUNTO DE INFLEXIÓN</div>
-                <h3>El Viaje a Buenos Aires y el Nuevo Mando</h3>
-                <p>Tras el retiro prematuro del fundador original, MAXIMO viajó personalmente a Buenos Aires para reunirse con él. Con la autorización oficial en mano, asumió el liderazgo para reorganizar el clan, sostener la bandera y llevarlo a lo más alto.</p>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-date">2021 - 2024 • LA ERA DORADA</div>
-                <h3>Campeones Argentinos y Organizadores</h3>
-                <p>Conquistamos el título nacional de 2021 y cuatro coronas interclanes consecutivas. Además, impulsamos la escena organizando el histórico 1.° Torneo Nacional Presencial en San Francisco, Córdoba (2023).</p>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-date">2026 • ACTUALIDAD</div>
-                <h3>20 Años Activos y Reclutando</h3>
-                <p>Con servidor propio de Breakthrough optimizado, sistema de ranking exclusivo y una comunidad unida en toda Latinoamérica, seguimos buscando nuevos soldados para defender el tag [GEA].</p>
-            </div>
+            <span class="link-all" style="cursor: default;">Breakthrough Oficial</span>
         </div>
-    </section>
 
-    <section id="servidor">
-        <h2 class="section-title">Servidor & Ranking GEA</h2>
-        <p class="section-subtitle">Entrá a entrenar con nosotros. Servidor protegido para garantizar partidas limpias.</p>
-        <div class="server-grid">
-            <div class="card-box">
-                <h3 style="color: var(--gold); margin-bottom: 12px;"><i class="fas fa-lock"></i> Servidor Privado MOHBT</h3>
-                <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">
-                    Por motivos de seguridad y para evitar ataques o jugadores anónimos, nuestra IP se mantiene oculta. Solicitá el acceso directo por WhatsApp para recibir la conexión y sumarte a las partidas.
-                </p>
-                <button onclick="pedirAccesoServer()" class="btn btn-gold" style="width: 100%; justify-content: center;">
-                    <i class="fab fa-whatsapp"></i> Solicitar IP por WhatsApp
-                </button>
-                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 15px;">
-                    * Es obligatorio ingresar con un Nick registrado (los jugadores sin nombre son filtrados del ranking).
-                </p>
-            </div>
+        <div class="activities-grid" id="activities-container">
+            <article class="activity-card">
+                <div class="activity-map-header" style="background-image: url('fondo-gea.jpg');">
+                    <div class="activity-badges">
+                        <span class="badge-mode">OBJ • 12 Rondas</span>
+                        <span class="badge-date">Hoy</span>
+                    </div>
+                    <div class="activity-map-title">
+                        <h3>Anzio (Breakthrough)</h3>
+                        <span>Resultado: Aliados 7 - 5 Eje</span>
+                    </div>
+                </div>
+                <div class="activity-body">
+                    <div class="activity-players-count">
+                        <span>Soldados en combate</span>
+                        <span>8 Jugadores</span>
+                    </div>
+                    <div class="player-tags">
+                        <span class="player-tag official">[GEA] MAXIMO</span>
+                        <span class="player-tag official">[GEA] FOX</span>
+                        <span class="player-tag official">[GEA] ANDRES</span>
+                        <span class="player-tag official">[GEA] RUDY</span>
+                        <span class="player-tag">Cazador_AR</span>
+                        <span class="player-tag">Sniper99</span>
+                        <span class="player-tag">Tango01</span>
+                        <span class="player-tag">Mendoza_BT</span>
+                    </div>
+                </div>
+            </article>
 
-            <div class="card-box">
-                <h3 style="color: var(--celeste); margin-bottom: 12px;"><i class="fas fa-trophy"></i> Top Jugadores Activos</h3>
-                <table class="ranking-table">
-                    <thead>
-                        <tr>
-                            <th>#</th>
-                            <th>País</th>
-                            <th>Soldado</th>
-                            <th>K/D Ratio</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>1</td>
-                            <td>🇦🇷</td>
-                            <td><strong>[GEA] MAXIMO</strong></td>
-                            <td>2.45</td>
-                        </tr>
-                        <tr>
-                            <td>2</td>
-                            <td>🇦🇷</td>
-                            <td>[GEA] Soldado_02</td>
-                            <td>2.10</td>
-                        </tr>
-                        <tr>
-                            <td>3</td>
-                            <td>🇨🇱</td>
-                            <td>[GEA] Soldado_03</td>
-                            <td>1.95</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <a href="#" id="link-ranking-completo" style="display: inline-block; margin-top: 15px; color: var(--gold); font-size: 0.9rem; text-decoration: none;">
-                    Ver sistema de ranking completo →
-                </a>
-            </div>
+            <article class="activity-card">
+                <div class="activity-map-header" style="background-image: url('fondo-gea.jpg');">
+                    <div class="activity-badges">
+                        <span class="badge-mode">TDM • 25 Min</span>
+                        <span class="badge-date">Ayer</span>
+                    </div>
+                    <div class="activity-map-title">
+                        <h3>Monte Cassino</h3>
+                        <span>Puntos: Aliados 150 - 138 Eje</span>
+                    </div>
+                </div>
+                <div class="activity-body">
+                    <div class="activity-players-count">
+                        <span>Soldados en combate</span>
+                        <span>6 Jugadores</span>
+                    </div>
+                    <div class="player-tags">
+                        <span class="player-tag official">[GEA] MAXIMO</span>
+                        <span class="player-tag official">[GEA] SAMBUCETTI</span>
+                        <span class="player-tag">Lobo_Solitario</span>
+                        <span class="player-tag">Viper</span>
+                        <span class="player-tag">Kobra</span>
+                        <span class="player-tag">Delta_Force</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="activity-card">
+                <div class="activity-map-header" style="background-image: url('fondo-gea.jpg');">
+                    <div class="activity-badges">
+                        <span class="badge-mode">FFA • 20 Min</span>
+                        <span class="badge-date">Hace 2 días</span>
+                    </div>
+                    <div class="activity-map-title">
+                        <h3>V2 Rocket</h3>
+                        <span>Ganador: [GEA] MAXIMO (48 Kills)</span>
+                    </div>
+                </div>
+                <div class="activity-body">
+                    <div class="activity-players-count">
+                        <span>Soldados en combate</span>
+                        <span>5 Jugadores</span>
+                    </div>
+                    <div class="player-tags">
+                        <span class="player-tag official">[GEA] MAXIMO</span>
+                        <span class="player-tag official">[GEA] FOX</span>
+                        <span class="player-tag">Rusher_CL</span>
+                        <span class="player-tag">Shadow</span>
+                        <span class="player-tag">GHOST</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="activity-card">
+                <div class="activity-map-header" style="background-image: url('fondo-gea.jpg');">
+                    <div class="activity-badges">
+                        <span class="badge-mode">OBJ • 10 Rondas</span>
+                        <span class="badge-date">Hace 3 días</span>
+                    </div>
+                    <div class="activity-map-title">
+                        <h3>Bizerte Harbor</h3>
+                        <span>Resultado: Aliados 6 - 4 Eje</span>
+                    </div>
+                </div>
+                <div class="activity-body">
+                    <div class="activity-players-count">
+                        <span>Soldados en combate</span>
+                        <span>6 Jugadores</span>
+                    </div>
+                    <div class="player-tags">
+                        <span class="player-tag official">[GEA] ANDRES</span>
+                        <span class="player-tag official">[GEA] RUDY</span>
+                        <span class="player-tag official">[GEA] MAXIMO</span>
+                        <span class="player-tag">Pampa_Arg</span>
+                        <span class="player-tag">Córdoba_88</span>
+                        <span class="player-tag">Halcón</span>
+                    </div>
+                </div>
+            </article>
         </div>
-    </section>
-
-    <section id="reclutamiento">
-        <h2 class="section-title">Alistate en el Clan GEA</h2>
-        <p class="section-subtitle">¿Tenés ganas de volver a jugar Breakthrough en equipo? Completá tus datos y escribinos directo.</p>
-        <form class="recruit-form" onsubmit="enviarWhatsApp(event)">
-            <div class="form-group">
-                <label>Tu Nick en el juego</label>
-                <input type="text" id="nick" placeholder="Ej: SoldadoArg" required>
-            </div>
-            <div class="form-group">
-                <label>País</label>
-                <input type="text" id="pais" placeholder="Ej: Argentina" required>
-            </div>
-            <div class="form-group">
-                <label>Experiencia en MOHAA / Breakthrough</label>
-                <select id="exp">
-                    <option value="Veterano (vuelvo después de años)">Veterano (vuelvo después de años)</option>
-                    <option value="Jugador activo">Jugador activo</option>
-                    <option value="Nuevo en el juego (necesito ayuda para instalar)">Nuevo en el juego (necesito ayuda para instalar)</option>
-                </select>
-            </div>
-            <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center;">
-                <i class="fab fa-whatsapp"></i> Postularme por WhatsApp
-            </button>
-        </form>
     </section>
 
     <footer>
-        <div class="nav-brand">CLAN <span>G.E.A</span> • DESDE 2006</div>
-        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 8px;">Seguinos en nuestras redes y sumate a nuestro servidor de voz</p>
+        <div class="nav-brand" style="justify-content: center;">CLAN <span>G.E.A</span> • DESDE 2006</div>
+        <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 8px;">Grupo Élite Argentino • Medal of Honor: Allied Assault & Breakthrough</p>
         <div class="social-links">
-            <a href="#" onclick="pedirAccesoServer()" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="servidor.html" title="WhatsApp / Acceso Server"><i class="fab fa-whatsapp"></i></a>
             <a href="https://discord.com" target="_blank" id="link-discord" title="Discord"><i class="fab fa-discord"></i></a>
             <a href="https://instagram.com" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
             <a href="https://facebook.com" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
         </div>
-        <p style="color: #555; font-size: 0.8rem; margin-top: 20px;">© 2006 - 2026 Grupo Élite Argentino (GEA). Liderado por MAXIMO.</p>
+        <p style="color: #555; font-size: 0.78rem;">© 2006 - 2026 Clan GEA. Liderado por MAXIMO.</p>
     </footer>
 
     <script src="script.js"></script>
