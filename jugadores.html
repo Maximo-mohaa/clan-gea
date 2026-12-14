@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clasificaciones ELO | Clan GEA</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .ladder-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-panel);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .ladder-table th {
+            background: #181b21;
+            color: var(--gold);
+            text-align: left;
+            padding: 14px 16px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .ladder-table td {
+            padding: 14px 16px;
+            border-bottom: 1px solid var(--border-subtle);
+            font-size: 0.92rem;
+        }
+        .ladder-table tr:hover { background: var(--bg-panel-hover); }
+        .badge-oficial {
+            background: rgba(212, 175, 55, 0.15);
+            border: 1px solid var(--gold);
+            color: var(--gold-bright);
+            font-size: 0.7rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <img src="escudo-gea.png" alt="GEA">
+            CLAN <span>G.E.A</span>
+        </a>
+        <div class="nav-links">
+            <a href="estrellas.html">Estrellas</a>
+            <a href="historia.html">Historia</a>
+            <a href="servidor.html">Servidor</a>
+            <a href="unirse.html">Unirse</a>
+            <a href="perfil.html" class="nav-btn-profile"><i class="fas fa-user-shield"></i> Mi Perfil / ELO</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <span class="section-kicker">Escalera Competitiva • Breakthrough</span>
+        <h1 class="section-title" style="font-size: 2.4rem;">Clasificaciones Oficiales</h1>
+        <p style="color: var(--text-muted); max-width: 650px; margin: 10px auto 0;">
+            Solo los jugadores con perfil activado suman puntos ELO oficiales. ¿Todavía no aparecés? Activá tu perfil ahora.
+        </p>
+    </header>
+
+    <section class="container">
+        <div style="margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <input type="text" id="buscar-jugador" onkeyup="filtrarTabla()" placeholder="Buscar soldado por nick..." style="padding: 10px 14px; border-radius: 5px; border: 1px solid #2c313c; background: #121418; color: #fff; width: 260px;">
+            <a href="perfil.html" class="btn btn-gold"><i class="fas fa-user-plus"></i> Activar mi Perfil ELO</a>
+        </div>
+
+        <div style="overflow-x: auto;">
+            <table class="ladder-table" id="tabla-clasificaciones">
+                <thead>
+                    <tr>
+                        <th>Pos</th>
+                        <th>Soldado</th>
+                        <th>País</th>
+                        <th>Estado</th>
+                        <th>ELO</th>
+                        <th>Partidas</th>
+                        <th>% Victorias</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-jugadores-body">
+                    <tr>
+                        <td><strong>#1</strong></td>
+                        <td><a href="perfil.html?user=MAXIMO" style="color:#fff; text-decoration:none; font-weight:700;">[GEA] MAXIMO</a></td>
+                        <td>🇦🇷 Argentina</td>
+                        <td><span class="badge-oficial">OFICIAL</span></td>
+                        <td style="color:var(--gold); font-weight:800;">1240</td>
+                        <td>85</td>
+                        <td>68%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>#2</strong></td>
+                        <td><a href="perfil.html?user=FOX" style="color:#fff; text-decoration:none; font-weight:700;">[GEA] FOX</a></td>
+                        <td>🇦🇷 Argentina</td>
+                        <td><span class="badge-oficial">OFICIAL</span></td>
+                        <td style="color:var(--gold); font-weight:800;">1195</td>
+                        <td>78</td>
+                        <td>64%</td>
+                    </tr>
+                    <tr>
+                        <td><strong>#3</strong></td>
+                        <td><a href="perfil.html?user=ANDRES" style="color:#fff; text-decoration:none; font-weight:700;">[GEA] ANDRES</a></td>
+                        <td>🇦🇷 Argentina</td>
+                        <td><span class="badge-oficial">OFICIAL</span></td>
+                        <td style="color:var(--gold); font-weight:800;">1160</td>
+                        <td>72</td>
+                        <td>61%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <div class="nav-brand" style="justify-content: center;">CLAN <span>G.E.A</span> • DESDE 2006</div>
+        <p style="color: #555; font-size: 0.78rem; margin-top: 15px;">© 2006 - 2026 Grupo Élite Argentino. Liderado por MAXIMO.</p>
+    </footer>
+
+    <script>
+        function filtrarTabla() {
+            const filtro = document.getElementById("buscar-jugador").value.toLowerCase();
+            const filas = document.querySelectorAll("#lista-jugadores-body tr");
+            filas.forEach(fila => {
+                const texto = fila.innerText.toLowerCase();
+                fila.style.display = texto.includes(filtro) ? "" : "none";
+            });
+        }
+    </script>
+</body>
+</html>
