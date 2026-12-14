@@ -179,7 +179,6 @@ nav {
 .page-header {
     padding: 140px 6% 40px;
     background: transparent !important;
-    border-bottom: 1px solid var(--border-subtle);
     text-align: center;
 }
 
