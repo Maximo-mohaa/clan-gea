@@ -447,7 +447,8 @@ body.bg-estrellas,
 body.bg-historia,
 body.bg-servidor,
 body.bg-unirse,
-body.bg-perfil {
+body.bg-perfil,
+body.bg-jugadores {
     background-size: cover;
     background-position: center top;
     background-attachment: fixed;
@@ -466,8 +467,11 @@ body.bg-servidor {
 body.bg-unirse {
     background-image: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.92) 100%), url('fondo-unirse.jpg');
 }
-body.bg-perfil {
+body.bg-perfil,
+body.bg-jugadores {
     background-image: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.92) 100%), url('fondo-perfil.jpg');
+}
+
 }
 
 .page-header {
