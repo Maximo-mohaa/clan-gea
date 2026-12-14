@@ -443,10 +443,34 @@ nav {
 
 /* PÁGINAS SECUNDARIAS Y PIE DE PÁGINA */
 .page-header {
-    padding: 130px 6% 50px;
-    background: linear-gradient(180deg, #14171d 0%, var(--bg-dark) 100%);
+    padding: 140px 6% 60px;
+    background-color: #14171d;
+    background-size: cover;
+    background-position: center;
     border-bottom: 1px solid var(--border-subtle);
     text-align: center;
+    position: relative;
+}
+
+.page-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 11, 13, 0.72) 0%, rgba(10, 11, 13, 0.94) 100%);
+    z-index: 1;
+}
+
+.page-header > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Fondos individuales por sección */
+.bg-estrellas { background-image: url('fondo-estrellas.jpg'); }
+.bg-historia  { background-image: url('fondo-historia.jpg'); }
+.bg-servidor  { background-image: url('fondo-servidor.jpg'); }
+.bg-unirse    { background-image: url('fondo-unirse.jpg'); }
+.bg-perfil    { background-image: url('fondo-perfil.jpg'); }
 }
 
 .card-box {
