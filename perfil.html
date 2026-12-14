@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Oficial y ELO | Clan GEA</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .profile-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+            gap: 30px;
+            align-items: start;
+        }
+        .profile-card {
+            background: var(--bg-panel);
+            border: 1px solid var(--border-gold);
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+        }
+        .profile-pic {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            border: 3px solid var(--gold);
+            margin: 0 auto 15px;
+            background: #1a1d24;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .profile-pic img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .status-pill {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+        .status-active {
+            background: rgba(46, 204, 113, 0.15);
+            border: 1px solid #2ecc71;
+            color: #2ecc71;
+        }
+        .status-inactive {
+            background: rgba(231, 76, 60, 0.15);
+            border: 1px solid #e74c3c;
+            color: #e74c3c;
+        }
+        .stat-row {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border-subtle);
+        }
+        .stat-box span {
+            display: block;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--gold);
+        }
+        .stat-box small {
+            color: var(--text-muted);
+            font-size: 0.75rem;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="nav-brand">
+            <img src="escudo-gea.png" alt="GEA">
+            CLAN <span>G.E.A</span>
+        </a>
+        <div class="nav-links">
+            <a href="estrellas.html">Estrellas</a>
+            <a href="historia.html">Historia</a>
+            <a href="servidor.html">Servidor</a>
+            <a href="unirse.html">Unirse</a>
+            <a href="perfil.html" class="nav-btn-profile active"><i class="fas fa-user-shield"></i> Mi Perfil / ELO</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <span class="section-kicker">Identidad Oficial • Sistema ELO</span>
+        <h1 class="section-title" style="font-size: 2.4rem;">Perfil del Soldado</h1>
+        <p style="color: var(--text-muted); max-width: 650px; margin: 10px auto 0;">
+            Activá tu perfil con tu Nick exacto de Breakthrough para que tus partidas sumen puntos ELO en la tabla oficial.
+        </p>
+    </header>
+
+    <section class="container">
+        <div class="profile-grid">
+            
+            <!-- Ficha del Jugador -->
+            <div class="profile-card">
+                <div class="profile-pic">
+                    <img src="escudo-gea.png" alt="Avatar">
+                </div>
+                <span id="perfil-estado" class="status-pill status-active">● Perfil Oficial Activo</span>
+                <h2 id="perfil-nick" style="color: #fff; font-size: 1.5rem;">[GEA] MAXIMO</h2>
+                <p id="perfil-pais" style="color: var(--celeste); font-size: 0.9rem; margin-top: 4px;">🇦🇷 Argentina • Miembro desde 2006</p>
+
+                <div class="stat-row">
+                    <div class="stat-box">
+                        <span id="perfil-elo">1240</span>
+                        <small>Puntos ELO</small>
+                    </div>
+                    <div class="stat-box">
+                        <span id="perfil-partidas">85</span>
+                        <small>Partidas</small>
+                    </div>
+                    <div class="stat-box">
+                        <span id="perfil-winrate">68%</span>
+                        <small>Victorias</small>
+                    </div>
+                </div>
+            </div>
+            <!-- Formulario de Registro / Activación -->
+            <div class="card-box" style="border-color: var(--border-gold);">
+                <h2 style="color: var(--gold); margin-bottom: 10px;"><i class="fas fa-id-card"></i> Activar mi Perfil ELO</h2>
+                <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 20px;">
+                    Si todavía jugás como invitado, registrá tu Nick exacto para empezar con <strong>1000 puntos ELO</strong> base y aparecer en el ranking.
+                </p>
+
+                <form id="form-activar-perfil" onsubmit="activarPerfilDemo(event)">
+                    <div class="form-group">
+                        <label>Nick exacto en el juego (Ej: [GEA] TuNick o TuNick)</label>
+                        <input type="text" id="reg-nick" placeholder="Escribí tu nombre tal cual entrás al server" required>
+                    </div>
+                    <div class="form-group">
+                        <label>País</label>
+                        <select id="reg-pais">
+                            <option value="🇦🇷 Argentina">🇦🇷 Argentina</option>
+                            <option value="🇨🇱 Chile">🇨🇱 Chile</option>
+                            <option value="🇺🇾 Uruguay">🇺🇾 Uruguay</option>
+                            <option value="🇧🇷 Brasil">🇧🇷 Brasil</option>
+                            <option value="🇵🇪 Perú">🇵🇪 Perú</option>
+                            <option value="🌎 Otro País">🌎 Otro País</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Correo electrónico (para recuperar tu cuenta)</label>
+                        <input type="email" id="reg-email" placeholder="tuemail@ejemplo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contraseña</label>
+                        <input type="password" id="reg-pass" placeholder="Mínimo 6 caracteres" required>
+                    </div>
+                    <button type="submit" class="btn btn-gold" style="width: 100%; justify-content: center;">
+                        <i class="fas fa-check-circle"></i> Crear y Activar Perfil Oficial
+                    </button>
+                </form>
+                <p id="mensaje-activacion" style="display:none; color: #2ecc71; font-size: 0.88rem; margin-top: 15px; text-align: center;"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="nav-brand" style="justify-content: center;">CLAN <span>G.E.A</span> • DESDE 2006</div>
+        <p style="color: #555; font-size: 0.78rem; margin-top: 15px;">© 2006 - 2026 Grupo Élite Argentino. Liderado por MAXIMO.</p>
+    </footer>
+
+    <script>
+        // Muestra vista previa si se entra desde una tarjeta del Top 10 (?user=FOX)
+        const params = new URLSearchParams(window.location.search);
+        const userParam = params.get("user");
+        if (userParam && userParam !== "MAXIMO") {
+            document.getElementById("perfil-nick").innerText = "[GEA] " + userParam;
+            document.getElementById("perfil-elo").innerText = "1150";
+            document.getElementById("perfil-partidas").innerText = "64";
+            document.getElementById("perfil-winrate").innerText = "61%";
+        }
+
+        // Simulación local hasta conectar Firebase en el siguiente paso
+        function activarPerfilDemo(e) {
+            e.preventDefault();
+            const nick = document.getElementById("reg-nick").value.trim();
+            const pais = document.getElementById("reg-pais").value;
+
+            document.getElementById("perfil-nick").innerText = nick;
+            document.getElementById("perfil-pais").innerText = pais + " • Perfil Activado Hoy";
+            document.getElementById("perfil-elo").innerText = "1000";
+            document.getElementById("perfil-partidas").innerText = "0";
+            document.getElementById("perfil-winrate").innerText = "0%";
+
+            const msg = document.getElementById("mensaje-activacion");
+            msg.innerText = "¡Listo! Tu ficha de soldado (" + nick + ") quedó activada con 1000 ELO base.";
+            msg.style.display = "block";
+        }
+    </script>
+</body>
+</html>
