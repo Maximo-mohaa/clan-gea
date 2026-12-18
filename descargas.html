@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descargas y Mapas | Clan GEA</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body style="background: linear-gradient(180deg, rgba(10,11,13,0.75) 0%, rgba(10,11,13,0.94) 100%), url('fondo-servidor.jpg') center/cover fixed no-repeat;">
+
+    <nav>
+        <div class="nav-left">
+            <a href="index.html" class="nav-brand">
+                <img src="escudo-gea.png" alt="GEA" style="width:32px; height:32px;">
+                CLAN <span>G.E.A</span>
+            </a>
+            <div class="dropdown">
+                <button class="dropbtn">Recursos <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></button>
+                <div class="dropdown-content">
+                    <a href="descargas.html"><i class="fas fa-download"></i> Descargar Juego</a>
+                    <a href="descargas.html#mapas"><i class="fas fa-map"></i> Pack de Mapas</a>
+                    <a href="galeria.html"><i class="fas fa-images"></i> Fotos de Juntadas</a>
+                    <a href="galeria.html#videos"><i class="fas fa-video"></i> Videos y Partidas</a>
+                    <a href="servidor.html"><i class="fas fa-book"></i> Reglas y Guías</a>
+                </div>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="miembros.html">Miembros</a>
+            <a href="estrellas.html">Estrellas</a>
+            <a href="historia.html">Historia</a>
+            <a href="servidor.html">Servidor</a>
+            <a href="unirse.html">Unirse</a>
+            <a href="perfil.html" class="nav-btn-profile"><i class="fas fa-user-shield"></i> Mi Perfil / ELO</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <span class="section-kicker">Arsenal Digital • Listo para Jugar</span>
+        <h1 class="section-title" style="font-size: 2.4rem;">Descargas Oficiales</h1>
+        <p style="color: var(--text-muted); max-width: 650px; margin: 10px auto 0;">
+            Todo lo que necesitás para instalar Medal of Honor: Allied Assault y Breakthrough en Windows 10/11 sin errores.
+        </p>
+    </header>
+
+    <section class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-bottom: 50px;">
+            
+            <div class="card-box" style="border-color: var(--gold);">
+                <span class="badge-mode">Juego Completo</span>
+                <h3 style="color: #fff; margin: 12px 0;">MOHAA + Spearhead + Breakthrough</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">
+                    Versión portable optimizada para PC actuales. Incluye los parches oficiales 1.11 y 2.40b listos para entrar al servidor.
+                </p>
+                <a href="#" onclick="pedirAccesoServer()" class="btn btn-gold" style="width: 100%; justify-content: center;">
+                    <i class="fas fa-download"></i> Solicitar Link de Descarga
+                </a>
+            </div>
+
+            <div class="card-box">
+                <span class="badge-mode" style="background: var(--celeste);">Optimización</span>
+                <h3 style="color: #fff; margin: 12px 0;">Parche Widescreen & FPS</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">
+                    Archivo de configuración para jugar en pantalla panorámica (1920x1080) sin bordes negros y con conexión estable.
+                </p>
+                <a href="#" onclick="pedirAccesoServer()" class="btn btn-dark" style="width: 100%; justify-content: center;">
+                    <i class="fas fa-sliders-h"></i> Pedir Config GEA
+                </a>
+            </div>
+
+        </div>
+
+        <div id="mapas" class="section-header">
+            <div>
+                <span class="section-kicker">Rotación del Servidor</span>
+                <h2 class="section-title">Pack de Mapas Custom</h2>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
+            <div class="card-box">
+                <h4 style="color: var(--gold); margin-bottom: 8px;"><i class="fas fa-map-marked-alt"></i> Pack Mapas Objetivo (OBJ)</h4>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px;">
+                    Incluye versiones competitivas y mapas clásicos de torneos interclanes. Pegar en la carpeta <code>mainta</code>.
+                </p>
+                <button onclick="pedirAccesoServer()" class="btn btn-dark" style="width: 100%; justify-content: center; font-size: 0.8rem;">
+                    <i class="fas fa-file-archive"></i> Descargar Pack OBJ
+                </button>
+            </div>
+
+            <div class="card-box">
+                <h4 style="color: var(--gold); margin-bottom: 8px;"><i class="fas fa-crosshairs"></i> Pack Mapas TDM / FFA</h4>
+                <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 15px;">
+                    Mapas dinámicos para entrenamientos rápidos y torneos 2v2 / 4v4.
+                </p>
+                <button onclick="pedirAccesoServer()" class="btn btn-dark" style="width: 100%; justify-content: center; font-size: 0.8rem;">
+                    <i class="fas fa-file-archive"></i> Descargar Pack TDM
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="nav-brand" style="justify-content: center;">CLAN <span>G.E.A</span> • DESDE 2006</div>
+        <p style="color: #555; font-size: 0.78rem; margin-top: 15px;">© 2006 - 2026 Grupo Élite Argentino. Liderado por |GEA|Maximo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
