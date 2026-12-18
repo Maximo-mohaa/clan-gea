@@ -3,26 +3,38 @@
 // ==========================================
 
 // 1. Poné tu número de WhatsApp con código de país (sin signos + ni espacios)
-// Ejemplo Argentina: "5491122334455"
-const WHATSAPP_MAXIMO = "5490000000000";
+const WHATSAPP_MAXIMO = "5492615660727";
 
 // 2. Pegá aquí el enlace de invitación permanente de su Discord
-const LINK_DISCORD = "https://discord.com";
+const LINK_DISCORD = "https://discord.gg/PHhYXphXz";
 
-// 3. Pegá aquí el enlace de la web donde tienen el sistema de ranking
-const LINK_RANKING = "#";
+// 3. Pegá aquí tus enlaces compartidos de Google Drive
+const DRIVE_JUEGO_COMPLETO_REVIVAL = "https://drive.google.com/file/d/18BpTr8vOCZ5JT1XyQCanTLMyKRaG8MWy/view?usp=sharing";
+const DRIVE_MAPAS_TDM-FFA-1     = " https://drive.usercontent.google.com/download?id=1OgxbG67ZID-B_KwrCkYL78rWXRXUy3G0&export=download";
+const DRIVE_MAPAS_OBJ-COMUNIDAD      = " https://drive.google.com/file/d/1Aui40NRn4o2WYLWvECDqgrlaQ2V33aBE/view?usp=share_link";
+const DRIVE_MAPAS_TDM_FFA-2  = "https://drive.google.com/file/d/1kw_zH3Vi31C9y1jUYoTHnKX07I5IVC50/view?usp=sharing";
 
 // ==========================================
 // FUNCIONES AUTOMÁTICAS (NO HACE FALTA TOCAR)
 // ==========================================
 
-// Cargar enlaces personalizados al abrir la página
 document.addEventListener("DOMContentLoaded", () => {
-    const discordBtn = document.getElementById("link-discord");
-    const rankingBtn = document.getElementById("link-ranking-completo");
-    
-    if (discordBtn) discordBtn.href = LINK_DISCORD;
-    if (rankingBtn) rankingBtn.href = LINK_RANKING;
+    // Conectar todos los botones de Discord
+    ["link-discord", "btn-discord-hero", "btn-discord-unirse"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.href = LINK_DISCORD;
+    });
+
+    // Conectar los 4 botones de descarga de Google Drive
+    const btnJuego = document.getElementById("btn-drive-juego");
+    const btnCfg   = document.getElementById("btn-drive-cfg");
+    const btnObj   = document.getElementById("btn-drive-obj");
+    const btnTdm   = document.getElementById("btn-drive-tdm");
+
+    if (btnJuego) btnJuego.href = DRIVE_JUEGO_COMPLETO_REVIVAL;
+    if (btnCfg)   btnCfg.href   = DRIVE_MAPAS_TDM_FFA_1;
+    if (btnObj)   btnObj.href   = DRIVE_MAPAS_OBJ_COMUNIDAD;
+    if (btnTdm)   btnTdm.href   = DRIVE_MAPAS_TDM_FFA_2;
 });
 
 // Función para pedir la IP oculta del servidor por WhatsApp
